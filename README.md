@@ -1,4 +1,4 @@
-# E-Commerce Web Scraping & Multithreading System
+# E-Commerce Web Scraping System – Amazon & eBay
 
 A Python-based web scraping project originally developed in 2020 to extract product information from Amazon and eBay using concurrent execution.
 
