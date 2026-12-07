@@ -1,0 +1,29 @@
+from spiders import app, ebay
+from run import run
+import time
+from threading import Thread
+
+answer = None
+# answer = "a"
+
+
+def spiders2():
+    while True:
+        time.sleep(2)
+        if answer != None:
+            return
+        start = time.time()
+        run()
+        end = time.time()
+        print(end-start)
+        print("----------")
+        print(app.A_product[0])
+        print("----------")
+        print(ebay.ebay_product[0])
+        print("----------")
+
+
+spide = Thread(target = spiders2)
+spide.start()
+answer = input("")
+
